@@ -1,0 +1,19 @@
+{
+  "name": "zalesmachine",
+  "owner": {
+    "name": "ZalesMachine",
+    "url": "https://zalesmachine.com"
+  },
+  "metadata": {
+    "description": "Plugins de ZalesMachine para vender B2B en Latinoamérica con Claude."
+  },
+  "plugins": [
+    {
+      "name": "gtm-os",
+      "source": "./plugins/gtm-os",
+      "description": "¿Estás construyendo una app para empresas? El GTM OS es cómo la vendés: ICP, leads validados, copy y campañas de email, LinkedIn y WhatsApp, operado desde Claude.",
+      "category": "sales",
+      "keywords": ["go-to-market", "outbound", "ventas", "sales", "b2b", "latam", "cold-email", "linkedin", "whatsapp"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ZalesMachine/gtm-os",
+  "title": "GTM OS by ZalesMachine",
+  "description": "B2B outbound for Latin America from Claude: ICP, validated leads, copy and email/LinkedIn/WhatsApp",
+  "version": "1.0.0",
+  "websiteUrl": "https://gtm-os.zalesmachine.com",
+  "repository": {
+    "url": "https://github.com/ZalesMachine/gtm-os-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gtm-os.zalesmachine.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token from the GTM OS App (Conectar Claude). Create a free account at https://gtm-os.zalesmachine.com/app/?crear=1",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
