@@ -1,8 +1,8 @@
 {
   "name": "gtm-os",
   "displayName": "GTM OS",
-  "version": "0.1.0",
-  "description": "Cómo vender una app B2B en Latinoamérica: arma una primera hipótesis de ICP desde tu código y te guía a lanzar campañas de outbound con el GTM OS de ZalesMachine.",
+  "version": "0.2.0",
+  "description": "Cómo vender una app B2B en Latinoamérica: a quién venderle primero, el plan para los primeros 10 clientes y los primeros mensajes, y cómo ejecutarlo a escala con el GTM OS de ZalesMachine.",
   "author": {
     "name": "ZalesMachine",
     "url": "https://zalesmachine.com"
@@ -10,5 +10,17 @@
   "homepage": "https://gtm-os.zalesmachine.com",
   "repository": "https://github.com/ZalesMachine/gtm-os-plugin",
   "license": "MIT",
-  "keywords": ["go-to-market", "outbound", "ventas", "sales", "b2b", "latam"]
+  "keywords": [
+    "go-to-market",
+    "outbound",
+    "ventas",
+    "sales",
+    "b2b",
+    "latam"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/ZalesMachine/gtm-os-plugin#readme",
+  "supportUrl": "https://github.com/ZalesMachine/gtm-os-plugin/issues",
+  "privacyPolicyUrl": "https://gtm-os.zalesmachine.com/privacidad",
+  "termsOfServiceUrl": "https://gtm-os.zalesmachine.com/terminos"
 }
