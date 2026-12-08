@@ -3,8 +3,17 @@
   "name": "io.github.ZalesMachine/gtm-os",
   "title": "GTM OS by ZalesMachine",
   "description": "B2B outbound for Latin America from Claude: ICP, validated leads, copy and email/LinkedIn/WhatsApp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://gtm-os.zalesmachine.com",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/ZalesMachine/gtm-os-plugin/main/plugins/gtm-os/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/ZalesMachine/gtm-os-plugin",
     "source": "github"
