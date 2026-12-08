@@ -38,20 +38,17 @@ ZalesMachine no los ve.
 ## Cómo empezar
 
 1. [Creá tu cuenta](https://gtm-os.zalesmachine.com/app/?crear=1) (1 minuto).
-2. En la App, **Conectar Claude** → **Generar mi conector**. Te da una URL personal: es un secreto, no la
-   pegues en un repo ni en un chat.
-3. Sumala a Claude:
-   - **claude.ai o la app de Claude:** Ajustes › Conectores › Agregar conector personalizado.
+2. Sumá el conector a Claude. La URL es la misma para todos y no cambia nunca:
+   **`https://gtm-os.zalesmachine.com/mcp`**
+   - **claude.ai o la app de Claude:** Ajustes › Conectores › Agregar conector personalizado, con esa URL.
+     No completes nada en la configuración avanzada. Tocá **Conectar**, iniciá sesión con tu cuenta del
+     GTM OS, elegí tu empresa y tocá **Permitir**.
    - **Claude Code** (terminal, VS Code o Cursor), en una carpeta para ventas aparte del repo de tu app:
      ```bash
-     claude mcp add --transport http gtm-os "<tu URL del conector>"
+     claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp
      ```
-     O con el token en un header (es la parte de la URL que empieza con `gtmos_`):
-     ```bash
-     claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp \
-       --header "Authorization: Bearer $GTM_OS_TOKEN"
-     ```
-4. Abrí una conversación nueva y escribí **"¡Arranquemos con el GTM OS!"**. Claude te guía con el resto.
+     Después, en Claude Code, `/mcp` → **gtm-os** → **Authenticate**, y el mismo inicio de sesión.
+3. Abrí una conversación nueva y escribí **"¡Arranquemos con el GTM OS!"**. Claude te guía con el resto.
 
 Video: [cómo usar el GTM OS desde Claude Code](https://www.youtube.com/watch?v=HIbgVPhrH1M)
 
@@ -98,10 +95,10 @@ out without your OK, and your leads live in your own database.
 
 - **Pricing:** 15-day free trial, no card, with 3,000 ZM Credits. Then USD 400/month, including 6,000 ZM
   Credits per month for the bundled data tools. A paid Claude plan and your sending tools are paid separately.
-- **Get started:** [create an account](https://gtm-os.zalesmachine.com/app/?crear=1), open **Conectar
-  Claude** in the App to get your connector URL, add it to Claude (Settings › Connectors › Add custom
-  connector) or to Claude Code with `claude mcp add --transport http gtm-os "<your connector URL>"`, and
-  say "Let's start with the GTM OS!".
+- **Get started:** [create an account](https://gtm-os.zalesmachine.com/app/?crear=1), then add the
+  connector `https://gtm-os.zalesmachine.com/mcp` to Claude (Settings › Connectors › Add custom connector)
+  or to Claude Code with `claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp`. Sign
+  in with your GTM OS account (OAuth), pick your company, allow it, and say "Let's start with the GTM OS!".
 - **Claude Code plugin:** `claude plugin marketplace add ZalesMachine/gtm-os-plugin` and
   `claude plugin install gtm-os@zalesmachine`. It adds a skill that helps you plan how to sell the app
   you're building and connect the GTM OS.

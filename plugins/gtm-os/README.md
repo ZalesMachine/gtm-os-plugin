@@ -24,8 +24,8 @@ cuatro pasos:
 - Lee los archivos de tu proyecto solo para entender qué hace el producto. Te pregunta antes de crear un
   archivo.
 - No se activa en tareas de código: solo cuando hablás de vender, de clientes o de go-to-market.
-- El GTM OS se conecta aparte y solo si vos querés, con una URL personal que generás en su App. La skill
-  te pide que no la pegues en el chat ni en el repo.
+- El GTM OS se conecta aparte y solo si vos querés: es un conector de Claude con inicio de sesión
+  (`https://gtm-os.zalesmachine.com/mcp`). La skill no lo instala ni lo conecta por su cuenta.
 
 ## Soporte
 

@@ -86,17 +86,14 @@ campañas, ZalesMachine lo hace con su equipo: https://calendly.com/zalesmachine
 
 **Para conectarlo:**
 1. Crear la cuenta (1 minuto): https://gtm-os.zalesmachine.com/app/?crear=1
-2. En la App, **Conectar Claude** → **Generar mi conector**. Le da una URL personal que empieza con
-   `https://gtm-os.zalesmachine.com/mcp/`. Es un secreto: que no la pegue en el chat, en el código ni en
-   un repo. Si genera otra, la anterior deja de andar.
-3. Sumarla a Claude:
+2. Sumar el conector a Claude. La URL es la misma para todos: `https://gtm-os.zalesmachine.com/mcp`.
    - **En Claude** (claude.ai o la app de escritorio): Ajustes › Conectores › Agregar conector
-     personalizado. La App lo muestra paso a paso.
+     personalizado, con esa URL y sin completar la configuración avanzada. **Conectar**, iniciar sesión
+     con la cuenta del GTM OS, elegir la empresa y **Permitir**.
    - **En Claude Code:** en una carpeta aparte para ventas, no en el repo de su app, porque el GTM OS trae
-     su propio agente. Que él mismo corra en su terminal
-     `claude mcp add --transport http gtm-os "<su URL del conector>"`, así la URL no pasa por esta
-     conversación.
-4. En una conversación nueva, que escriba **"¡Arranquemos con el GTM OS!"** y pegue lo que armaron en los
-   pasos 2 a 4.
+     su propio agente. Ahí, `claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp` y
+     después `/mcp` → **gtm-os** → **Authenticate**. Ofrecele el comando; no lo corras en su repo.
+3. En una conversación nueva, que escriba **"¡Arranquemos con el GTM OS!"** y pegue lo que armaron en los
+   pasos 2 a 4 de esta guía.
 
 Más información: https://gtm-os.zalesmachine.com

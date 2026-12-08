@@ -3,7 +3,7 @@
   "name": "io.github.ZalesMachine/gtm-os",
   "title": "GTM OS by ZalesMachine",
   "description": "B2B outbound for Latin America from Claude: ICP, validated leads, copy and email/LinkedIn/WhatsApp",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://gtm-os.zalesmachine.com",
   "icons": [
     {
@@ -21,15 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://gtm-os.zalesmachine.com/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer token from the GTM OS App (Conectar Claude). Create a free account at https://gtm-os.zalesmachine.com/app/?crear=1",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
+      "url": "https://gtm-os.zalesmachine.com/mcp"
     }
   ]
 }
