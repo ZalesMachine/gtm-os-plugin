@@ -1,8 +1,8 @@
 {
   "name": "gtm-os",
   "displayName": "GTM OS",
-  "version": "0.3.1",
-  "description": "Cómo vender una app B2B en Latinoamérica: a quién venderle primero, el plan para los primeros 10 clientes y los primeros mensajes, y cómo ejecutarlo a escala con el GTM OS de ZalesMachine.",
+  "version": "0.4.0",
+  "description": "El go-to-market de una app B2B en Latinoamérica con el método del GTM OS de ZalesMachine: ICP, plan por canal, outbound, contenido en LinkedIn, SEO y AEO, newsletter, nurturing, anuncios y métricas.",
   "author": {
     "name": "ZalesMachine",
     "url": "https://zalesmachine.com"
@@ -13,6 +13,9 @@
   "keywords": [
     "go-to-market",
     "outbound",
+    "inbound",
+    "seo",
+    "aeo",
     "ventas",
     "sales",
     "b2b",

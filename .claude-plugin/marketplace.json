@@ -11,9 +11,21 @@
     {
       "name": "gtm-os",
       "source": "./plugins/gtm-os",
-      "description": "¿Estás construyendo una app para empresas? El GTM OS es cómo la vendés: ICP, leads validados, copy y campañas de email, LinkedIn y WhatsApp, operado desde Claude.",
+      "description": "¿Estás construyendo una app para empresas? El método del GTM OS para venderla: ICP, plan por canal, outbound, contenido en LinkedIn, SEO y AEO, newsletter, nurturing y anuncios.",
       "category": "sales",
-      "keywords": ["go-to-market", "outbound", "ventas", "sales", "b2b", "latam", "cold-email", "linkedin", "whatsapp"]
+      "keywords": [
+        "go-to-market",
+        "outbound",
+        "inbound",
+        "seo",
+        "aeo",
+        "ventas",
+        "sales",
+        "b2b",
+        "latam",
+        "linkedin",
+        "whatsapp"
+      ]
     }
   ]
 }

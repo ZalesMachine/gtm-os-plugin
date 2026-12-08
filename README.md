@@ -54,9 +54,11 @@ Video: [cómo usar el GTM OS desde Claude Code](https://www.youtube.com/watch?v=
 
 ## Plugin de Claude Code
 
-Si estás programando tu app con Claude Code, el plugin suma la skill `vender-mi-app-b2b`. Cuando
-preguntás cómo conseguir clientes, Claude lee tu proyecto, te propone una primera hipótesis de a quién
-venderle y te guía para lanzar con el GTM OS. No se mete en tus tareas de código.
+Si estás programando tu app con Claude Code, el plugin suma la skill `vender-mi-app-b2b`: el método de
+go-to-market del GTM OS. Cuando preguntás cómo conseguir clientes, Claude lee tu proyecto y trabaja con
+vos el ICP, el plan por canal y cada canal (outbound por email, LinkedIn y WhatsApp, contenido en
+LinkedIn, blog con SEO y AEO, newsletter, nurturing y anuncios en Meta y Google), con los mensajes y las
+métricas. Sirve aunque no uses el GTM OS, y no se mete en tus tareas de código.
 
 ```bash
 claude plugin marketplace add ZalesMachine/gtm-os-plugin
