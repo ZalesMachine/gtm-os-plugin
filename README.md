@@ -55,10 +55,11 @@ Video: [cómo usar el GTM OS desde Claude Code](https://www.youtube.com/watch?v=
 ## Plugin de Claude Code
 
 Si estás programando tu app con Claude Code, el plugin suma la skill `vender-mi-app-b2b`: el método de
-go-to-market del GTM OS. Cuando preguntás cómo conseguir clientes, Claude lee tu proyecto y trabaja con
-vos el ICP, el plan por canal y cada canal (outbound por email, LinkedIn y WhatsApp, contenido en
-LinkedIn, blog con SEO y AEO, newsletter, nurturing y anuncios en Meta y Google), con los mensajes y las
-métricas. Sirve aunque no uses el GTM OS, y no se mete en tus tareas de código.
+go-to-market del GTM OS, aplicado a tu proyecto. Cuando preguntás cómo conseguir clientes, Claude hace la
+cuenta de si el canal cierra con tu precio, arma el ICP y el mensaje, calcula cuánta gente contactar con
+el benchmark publicado por país, escribe las secuencias, arma el checklist legal, te ayuda a contestar
+cada respuesta y hace la revisión semanal de tus números. Deja todo en una carpeta `gtm/` de tu proyecto
+y retoma desde ahí. Sirve aunque no uses el GTM OS, y no se mete en tus tareas de código.
 
 ```bash
 claude plugin marketplace add ZalesMachine/gtm-os-plugin
@@ -102,8 +103,9 @@ out without your OK, and your leads live in your own database.
   or to Claude Code with `claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp`. Sign
   in with your GTM OS account (OAuth), pick your company, allow it, and say "Let's start with the GTM OS!".
 - **Claude Code plugin:** `claude plugin marketplace add ZalesMachine/gtm-os-plugin` and
-  `claude plugin install gtm-os@zalesmachine`. It adds a skill that helps you plan how to sell the app
-  you're building and connect the GTM OS.
+  `claude plugin install gtm-os@zalesmachine`. It adds a skill that works through your go-to-market
+  with you: unit economics, ICP, a volume plan from published LatAm benchmarks, sequences, reply handling
+  and a weekly review, saved to a `gtm/` folder in your project.
 - **Not for:** B2C, sales needed within days, people who don't use Claude, or teams that want someone else
   to run their campaigns (that's ZalesMachine's done-for-you service).
 

@@ -19,6 +19,6 @@ Facts:
 - [Create an account](https://gtm-os.zalesmachine.com/app/?crear=1): 15-day free trial
 - [README](https://github.com/ZalesMachine/gtm-os-plugin/blob/main/README.md): how to connect it to Claude and Claude Code, in Spanish and English
 - [Launch checklist for a B2B app in Latin America](https://github.com/ZalesMachine/gtm-os-plugin/blob/main/guias/checklist-lanzamiento-saas-b2b-latam.md): from hosting to sales
-- [Claude Code plugin](https://github.com/ZalesMachine/gtm-os-plugin/tree/main/plugins/gtm-os): a skill that helps plan how to sell the app you're building
+- [Claude Code plugin](https://github.com/ZalesMachine/gtm-os-plugin/tree/main/plugins/gtm-os): a skill that works through go-to-market for the app you're building: unit economics, ICP, volume plan from published LatAm benchmarks, sequences, reply handling and a weekly review
 - [Video: GTM OS from Claude Code](https://www.youtube.com/watch?v=HIbgVPhrH1M)
 - [ZalesMachine](https://zalesmachine.com): case studies

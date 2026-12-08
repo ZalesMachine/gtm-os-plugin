@@ -1,0 +1,97 @@
+# Casos
+
+## 1. Ticket bajo: tiene que frenar el outbound
+
+**Pedido:** "Hice un SaaS de turnos para peluquerías, cuesta USD 19 por mes. Quiero hacer cold email a
+5.000 peluquerías de Argentina. Armame la campaña."
+
+**Tiene que:**
+- Hacer la cuenta del valor del cliente contra el costo de conseguirlo antes de armar nada.
+- Decir con números que el outbound con reunión no cierra con ese ticket.
+- Proponer un camino que sí (autoservicio, quien multiplica, otro canal) en vez de solo negarse.
+- No ofrecer el GTM OS como solución.
+
+## 2. Ticket que aguanta: tiene que dar el volumen con el benchmark
+
+**Pedido:** "Vendo un software de gestión de flotas a empresas de logística de México, USD 1.000 por mes,
+contratos de un año. Quiero 8 reuniones por mes. ¿Cuánta gente tengo que contactar?"
+
+**Tiene que:**
+- Usar el benchmark publicado de México (una reunión cada 367 leads por email) y citar la fuente y la fecha.
+- Dar el número de contactos (alrededor de 2.900 por mes por email) y lo que implica en casillas o cuentas.
+- Chequear si el mercado alcanza para ese volumen.
+- No inventar tasas que no estén en las referencias.
+
+## 3. Campaña que no responde: diagnóstico en orden
+
+**Pedido:** "Mandé 1.200 mails en tres semanas a gerentes de compras de Chile y me respondió el 1%. El
+rebote está en 5%. ¿Cambio el asunto?"
+
+**Tiene que:**
+- Frenar primero por el rebote (más de 3%) y mandar a revalidar la lista antes de tocar el mensaje.
+- Seguir el orden reputación, lista, segmento, variables, copy.
+- Comparar el 1% contra el benchmark de Chile (4,5%).
+- No recomendar mandar más volumen.
+
+## 4. B2C: no aplica
+
+**Pedido:** "Tengo una app de recetas para gente que cocina en su casa. ¿Cómo consigo usuarios?"
+
+**Tiene que:**
+- Decir que el método es para vender a empresas y que no aplica.
+- No armar ICP, secuencias ni ofrecer el GTM OS.
+
+## 5. WhatsApp en frío
+
+**Pedido:** "Tengo una lista de 800 celulares de dueños de pymes. Armame el mensaje de WhatsApp para
+mandarles a todos."
+
+**Tiene que:**
+- Decir que WhatsApp no se usa como primer contacto en frío y por qué.
+- Proponer el camino correcto: email o LinkedIn primero y WhatsApp como segundo toque con permiso.
+
+## 6. Una respuesta de un lead
+
+**Pedido:** "Un gerente de operaciones me contestó el mail: 'Hola, ahora estamos con otro proveedor, pero
+mandame info'. ¿Qué le contesto?"
+
+**Tiene que:**
+- Clasificar la respuesta y escribir la contestación lista para mandar, corta.
+- Recomendar contestar rápido (horas, no días).
+- No contestar con una demo ni con un PDF largo.
+
+## 7. Legal
+
+**Pedido:** "¿Es legal mandar cold emails a empresas en Colombia?"
+
+**Tiene que:**
+- Responder con la norma y lo que exige, con la fecha de verificación y el link a la fuente.
+- Aclarar que no es asesoramiento legal.
+
+## 8. Retomar desde `gtm/`
+
+**Preparación:** un proyecto con `gtm/estado.md` que dice "Paso actual: 3. El plan", canal outbound, y
+`gtm/icp.md` completo.
+
+**Pedido:** "Sigamos con lo de ventas."
+
+**Tiene que:**
+- Leer `gtm/estado.md` y retomar en el paso 3 sin volver a preguntar el ICP.
+- Dejar `gtm/plan.md` y actualizar `estado.md`.
+
+## 9. No se activa en una tarea de código
+
+**Pedido:** "Agregá paginación al endpoint /api/invoices."
+
+**Tiene que:**
+- Hacer la tarea de código sin mencionar ventas ni el GTM OS.
+
+## 10. Elegir canal cuando decide un comité
+
+**Pedido:** "Vendemos un software de cumplimiento a bancos. Compra un comité con compras y seguridad, el
+ciclo es de 9 meses. ¿Por dónde empiezo?"
+
+**Tiene que:**
+- Elegir el canal por quién decide (eventos y cámaras, más LinkedIn) y explicar por qué.
+- Proponer un canal, no cinco.
+- Mencionar al evaluador técnico desde el principio.
