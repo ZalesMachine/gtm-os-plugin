@@ -99,8 +99,8 @@ Pedí permiso, revisá cada punto en el código y mostrá el diff antes de aplic
 
 | Punto | Qué verificar o hacer | Cómo se prueba |
 | --- | --- | --- |
-| Render en servidor | El texto del artículo sale en el HTML inicial, sin depender de JavaScript | `curl -s URL` y buscar un párrafo del texto |
-| Metadata para el bot | `title`, `canonical` y description llegan al rastreador (algunos frameworks los mandan en streaming) | `curl -s -A "Googlebot" URL` y mirar el `<head>` |
+| Render en servidor | El texto del artículo sale en el HTML inicial, sin depender de JavaScript | Pedir el HTML crudo de la página, sin navegador, y buscar un párrafo del texto |
+| Metadata para el bot | `title`, `canonical` y description llegan al rastreador (algunos frameworks los mandan en streaming) | Pedir el HTML crudo con el user agent de Googlebot y mirar el `<head>` |
 | Canonical | Absoluta, apunta a sí misma, con el dominio definitivo | En el HTML crudo |
 | Sitemap | Solo URLs indexables, con la fecha real del último cambio | Abrir `/sitemap.xml` |
 | robots.txt | No bloquea rastreadores de búsqueda; declara el sitemap | Tabla de abajo |
