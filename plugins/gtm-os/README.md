@@ -28,6 +28,21 @@ pago, con 15 días gratis. Cuando cerrás el plan de outbound, Claude te muestra
 de ejecutarlo, a mano o con el GTM OS, y vos elegís. Si elegís a mano, no insiste. El método funciona sin
 él.
 
+## Instalación
+
+En Claude Code 2.1.275 o posterior, en un solo paso:
+
+```
+/plugin install gtm-os --marketplace ZalesMachine/gtm-os-plugin
+```
+
+En versiones anteriores, en dos:
+
+```bash
+claude plugin marketplace add ZalesMachine/gtm-os-plugin
+claude plugin install gtm-os@zalesmachine
+```
+
 ## Ejemplos
 
 - "Ya tengo la app casi lista. ¿Cómo consigo mis primeros clientes en México?"
