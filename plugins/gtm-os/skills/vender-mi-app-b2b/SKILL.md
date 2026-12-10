@@ -55,6 +55,9 @@ Benchmark publicado de ZalesMachine, por lead contactado, del 10 de febrero de 2
 | Estados Unidos | 2,0% | 1.682 | 12,7% | 1.856 |
 
 - **Contactos por mes = reuniones que quiere x leads por reunión de su país.** No uses otras tasas.
+- **La línea conservadora:** la tabla es el promedio de todos los leads; la empresa típica necesita más,
+  unos 870 leads por reunión por email y 1.270 por LinkedIn en LATAM. No se planifica con eso: se chequea
+  que el universo y la cuenta aguanten también ese volumen (`plan-y-canales.md`).
 - **Se frena hoy** con rebote de más de 3%, quejas de spam de más de 0,3% o bajas de más de 1%. Antes de
   tocar el mensaje se arregla eso.
 - **El orden para diagnosticar:** llegada y reputación, lista, segmento, variables, y recién al final el

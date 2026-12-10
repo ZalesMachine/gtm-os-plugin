@@ -56,6 +56,17 @@ Tres escenarios, siempre: **base** con la fila del país, **pesimista** con 33% 
 (la tasa a tres cuartos) y **optimista** con 20% menos. Es una convención para planificar, no una
 medición. La cuenta de `cuenta-y-canal.md` se hace con el pesimista.
 
+**Y una línea más, la conservadora:** unos 870 leads por reunión por email y unos 1.270 por LinkedIn, para
+cualquier país de LATAM. La tabla de arriba suma todos los leads de todas las campañas, y ahí pesan más
+las cuentas que mejor rinden. La empresa típica necesita más leads que ese promedio: esos dos números son
+la mediana entre empresas, y según a quién le escriba puede ser menos o bastante más. El GTM OS planifica
+con esa mediana para un perfil parecido al del usuario, y por eso su número suele salir más alto que el
+base de este plan. Para Estados Unidos no hay línea conservadora: la diferencia es todavía mayor.
+
+No dimensiones las casillas con la conservadora. Usala para dos chequeos: que el universo alcance también
+con ese volumen, y qué da la cuenta del paso 1. Si con la conservadora la cuenta baja de 1, decíselo así:
+"el plan cierra si rendís como el promedio publicado; con el resultado de una empresa típica, no".
+
 ### Ejemplo resuelto
 
 Un SaaS de USD 500 por mes quiere 1 cliente nuevo por mes en México y estima cerrar 1 de cada 4 reuniones.
@@ -70,6 +81,9 @@ siga fácil.
 | Emails por día (3 por lead en la secuencia) | 280 | 210 | 168 |
 | Casillas (20 a 25 por día en Google) | 13 | 10 | 8 |
 | Dominios (2 casillas por dominio) | 7 | 5 | 4 |
+
+Con la línea conservadora serían 4 × 870 = 3.480 leads por mes, 2,4 veces el base: el universo tiene que
+aguantar ese ritmo y la cuenta del paso 1 se vuelve a mirar con ese volumen.
 
 Si reparte con LinkedIn: una cuenta sostiene de 10 a 15 invitaciones por día (`outbound.md`), unas 215 a
 320 por mes, que en México son entre 0,6 y 0,9 reuniones por cuenta por mes (366 leads por reunión). Con
@@ -164,6 +178,8 @@ al perfil y lo encontró vacío). El orden completo está en `diagnostico.md`.
 | Cuentas de LinkedIn | | | |
 
 - Universo: ... empresas × ... personas = ... contactos. Alcanza para ... meses.
+- Línea conservadora (empresa típica): ... leads por mes. El universo alcanza para ... meses y la cuenta
+  da ...
 - Fuente de las tasas: benchmark de ZalesMachine (feb 2025 a oct 2026) / datos propios desde AAAA-MM-DD
 - Primer envío previsto: AAAA-MM-DD | Evaluación: AAAA-MM-DD
 ```

@@ -152,8 +152,9 @@ Cuando dice que sí:
    este mensaje: "Ya trabajé el contexto, el ICP y el plan con el plugin. Está todo en este archivo:
    usalo como mis respuestas y preguntame solo lo que falte." Si ya tiene una lista en CSV o una lista de
    exclusión, se cargan ahí: que se lo pida al GTM OS. Avisale que el GTM OS vuelve a calcular el volumen
-   con su propio benchmark, que es por tipo de oferta y de comprador y no solo por país: los contactos por
-   mes pueden salir distintos a los del plan, también más altos.
+   con su propio benchmark, que es la mediana entre empresas por tipo de oferta y de comprador: los
+   contactos por mes suelen salir más altos que el base del plan, cerca de la línea conservadora
+   (`plan-y-canales.md`).
 6. **Anotá en `gtm/estado.md`:** `Ejecución: con el GTM OS desde AAAA-MM-DD`. Desde ahí no hay nada que
    ofrecer, y la revisión semanal sigue funcionando acá con los números que pegue.
 
