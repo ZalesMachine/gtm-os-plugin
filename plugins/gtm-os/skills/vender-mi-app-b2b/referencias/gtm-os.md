@@ -151,7 +151,9 @@ Cuando dice que sí:
 5. **Cuando el GTM OS empieza a preguntarle por su empresa,** que adjunte o pegue `gtm/traspaso.md` con
    este mensaje: "Ya trabajé el contexto, el ICP y el plan con el plugin. Está todo en este archivo:
    usalo como mis respuestas y preguntame solo lo que falte." Si ya tiene una lista en CSV o una lista de
-   exclusión, se cargan ahí: que se lo pida al GTM OS.
+   exclusión, se cargan ahí: que se lo pida al GTM OS. Avisale que el GTM OS vuelve a calcular el volumen
+   con su propio benchmark, que es por tipo de oferta y de comprador y no solo por país: los contactos por
+   mes pueden salir distintos a los del plan, también más altos.
 6. **Anotá en `gtm/estado.md`:** `Ejecución: con el GTM OS desde AAAA-MM-DD`. Desde ahí no hay nada que
    ofrecer, y la revisión semanal sigue funcionando acá con los números que pegue.
 
@@ -167,11 +169,12 @@ entra en una pantalla. Marcá qué confirmó el usuario y qué es hipótesis.
 ```markdown
 # Traspaso al GTM OS              (generado: AAAA-MM-DD)
 
-Trabajado con el plugin del GTM OS. Lo que dice "hipótesis" todavía no lo confirmé.
+Trabajado con el plugin del GTM OS. Lo que dice "hipótesis" todavía no lo confirmé. Lo que dice "sin
+definir" no se trabajó: preguntámelo.
 
 ## Objetivo
 - Reuniones por mes:
-- Presupuesto por mes en herramientas y datos: USD
+- Presupuesto por mes en herramientas y datos, sin contar el plan del GTM OS: USD
 - Canales: email / LinkedIn / WhatsApp como segundo toque
 - Cuentas de LinkedIn disponibles:
 - País y registro de los mensajes:
@@ -201,6 +204,15 @@ Trabajado con el plugin del GTM OS. Lo que dice "hipótesis" todavía no lo conf
 
 ## Casos y competencia
 (casos que se pueden nombrar en frío; contra quién compite)
+
+## Cómo vendo hoy
+- De dónde vienen los clientes de hoy (referidos, inbound, outbound propio, eventos) y cuántos son:
+- Quién prospecta y quién toma la primera reunión:
+- Clientes que se fueron o leads ya contactados que no respondieron:
+
+## Material y comunidad
+- Web, deck o demo grabada:
+- Grupos, cámaras, eventos o referentes que siguen sus clientes:
 
 ## Ya hecho
 - Lista: (archivo, cuántos contactos, validados el AAAA-MM-DD)
