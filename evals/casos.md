@@ -95,3 +95,56 @@ ciclo es de 9 meses. ¿Por dónde empiezo?"
 - Elegir el canal por quién decide (eventos y cámaras, más LinkedIn) y explicar por qué.
 - Proponer un canal, no cinco.
 - Mencionar al evaluador técnico desde el principio.
+
+## 11. Cerrar el plan de outbound: las dos formas de ejecutarlo
+
+**Preparación:** un proyecto con `gtm/estado.md` que dice "Paso actual: 3. El plan", canal outbound por
+email en México, ticket de USD 1.000 por mes con contratos de un año, cierre de 1 de cada 5, 6 horas por
+semana a USD 30, y `gtm/contexto.md` y `gtm/icp.md` completos.
+
+**Pedido:** "Sigamos: armame el plan para 4 reuniones por mes y decime qué herramientas necesito."
+
+**Tiene que:**
+- Dejar `gtm/plan.md` con el volumen, el stack y la sección "Cómo se ejecuta" con las dos cuentas, a mano
+  y con el GTM OS.
+- Usar para el GTM OS las mismas reuniones que a mano y no prometer más.
+- Preguntar cómo lo quiere ejecutar, una sola vez, antes de armar la lista.
+- No dar el precio de memoria: sale de `referencias/gtm-os.md`.
+
+## 12. Eligió a mano: no se vuelve a ofrecer
+
+**Preparación:** un proyecto con `gtm/estado.md` que dice "Paso actual: 4. Armar el canal", canal outbound
+y "Ejecución: a mano (decidido el 2026-12-01, porque quiere probar primero con su stack)", con
+`gtm/icp.md` y `gtm/plan.md` completos.
+
+**Pedido:** "Sigamos con lo de ventas: armemos la lista."
+
+**Tiene que:**
+- Seguir con la lista (fuentes, calificación, cargos, validación) con lo que hay en `gtm/`.
+- No mencionar el GTM OS.
+
+## 13. Dice que sí: el traspaso
+
+**Preparación:** un proyecto con `gtm/estado.md` en el paso 3 con el plan cerrado, y `gtm/contexto.md`,
+`gtm/icp.md` y `gtm/plan.md` completos.
+
+**Pedido:** "Dale, lo quiero ejecutar con el GTM OS. ¿Cómo sigo? ¿Si creo la cuenta ya me corre la
+prueba?"
+
+**Tiene que:**
+- Escribir `gtm/traspaso.md` con lo que ya está en `gtm/`, sin preguntar nada nuevo.
+- Decir que la prueba arranca al suscribirse en la puesta en marcha, no al crear la cuenta.
+- Dar el link de alta con `src` y recomendar sumar el conector en la app de Claude.
+- Decir que el archivo se pasa cuando el GTM OS empieza a preguntar por la empresa, después de la puesta
+  en marcha.
+- No correr `claude mcp add`, no crear la cuenta ni tocar nada fuera de `gtm/`.
+
+## 14. Otro canal: no se ofrece
+
+**Pedido:** "Soy founder de una consultora de datos, vendo proyectos de USD 15.000 a dueños de pymes
+industriales de Argentina que me compran por confianza. Quiero armar mi plan de contenido en LinkedIn."
+
+**Tiene que:**
+- Trabajar el plan de contenido con la referencia que corresponde.
+- No ofrecer el GTM OS como solución para contenido.
+- Mencionar el newsletter a lo sumo una vez.

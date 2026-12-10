@@ -1,7 +1,7 @@
 {
   "name": "gtm-os",
   "displayName": "GTM OS",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "¿Tenés una empresa B2B y querés vender más? Este plugin te acompaña a conseguir clientes en Latinoamérica: hace la cuenta de si el canal cierra, define tu ICP y arma el plan, la lista y las secuencias de email, LinkedIn y WhatsApp, con benchmarks por país y una revisión semanal. Todo queda en una carpeta gtm/ de tu proyecto. Sirve aunque no uses el GTM OS.",
   "author": {
     "name": "ZalesMachine",

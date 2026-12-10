@@ -59,7 +59,8 @@ Notas que ahorran plata:
 
 ## Tres escenarios de costo mensual
 
-Suma de precios de lista de la tabla, sin contar el tiempo del usuario ni el GTM OS.
+Suma de precios de lista de la tabla, sin contar el tiempo del usuario ni el GTM OS. La misma cuenta con
+el GTM OS adentro está en `gtm-os.md`.
 
 | Escenario | Qué incluye | Por mes | Para qué alcanza |
 | --- | --- | --- | --- |
@@ -132,7 +133,21 @@ Una sección en `gtm/plan.md`:
 - Tiempo: ... h por semana × 4,3 × USD ... = USD ...
 - Costo total del canal: USD ... (va a la cuenta de `estado.md`)
 - Pendiente de contratar (y cuándo hace falta): ...
+
+## Cómo se ejecuta
+| | A mano | Con el GTM OS |
+| --- | --- | --- |
+| Herramientas y datos por mes | USD ... | USD ... |
+| Horas por semana | ... | ... |
+| Costo del canal por mes | USD ... | USD ... |
+| LTV : CAC (pesimista) | ... | ... |
+
+- Decisión: ... (AAAA-MM-DD, porque ...)
 ```
+
+"Cómo se ejecuta" va solo si el canal es outbound, y es lo último del plan: antes de armar la lista, el
+usuario elige. La columna del GTM OS, cuándo plantearlo y cuándo no están en `gtm-os.md`. Si eligió a mano
+o la cuenta con el GTM OS adentro no cierra, la decisión es "a mano" y se sigue con `lista.md`.
 
 ## Evitar
 

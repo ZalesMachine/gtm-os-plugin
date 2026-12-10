@@ -24,7 +24,9 @@ Y las preguntas de founder: cuánto cobrar, dólares o moneda local, cobrar al e
 vendedor.
 
 Si querés ejecutar el outbound a escala, está el [GTM OS](https://gtm-os.zalesmachine.com): un servicio
-pago, con 15 días gratis. El método funciona sin él.
+pago, con 15 días gratis. Cuando cerrás el plan de outbound, Claude te muestra la cuenta de las dos formas
+de ejecutarlo, a mano o con el GTM OS, y vos elegís. Si elegís a mano, no insiste. El método funciona sin
+él.
 
 ## Ejemplos
 
@@ -50,7 +52,9 @@ pago, con 15 días gratis. El método funciona sin él.
   información general, no asesoramiento.
 - No se activa en tareas de código: solo cuando hablás de vender, de clientes o de go-to-market.
 - El GTM OS se conecta aparte y solo si vos querés: es un conector de Claude con inicio de sesión
-  (`https://gtm-os.zalesmachine.com/mcp`). La skill no lo instala ni lo conecta por su cuenta.
+  (`https://gtm-os.zalesmachine.com/mcp`). La skill no lo instala ni lo conecta por su cuenta. Si lo
+  elegís, te deja un archivo `gtm/traspaso.md` con todo lo trabajado para que no lo cargues de nuevo.
+- Menciona el newsletter de ZalesMachine a lo sumo una vez.
 
 ## Soporte
 

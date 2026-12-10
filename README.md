@@ -6,7 +6,7 @@ El GTM OS es el sistema de outbound de [ZalesMachine](https://zalesmachine.com) 
 Latinoamérica, operado por vos desde Claude. Define con vos a quién venderle, arma listas de leads
 validados, escribe el copy y lanza campañas por email, LinkedIn y WhatsApp con tus propias herramientas.
 
-[English below](#english) · [Sitio](https://gtm-os.zalesmachine.com) · [Probalo 15 días gratis](https://gtm-os.zalesmachine.com/app/?crear=1)
+[English below](#english) · [Sitio](https://gtm-os.zalesmachine.com) · [Probalo 15 días gratis](https://gtm-os.zalesmachine.com/app/?crear=1&src=github)
 
 Este repo no tiene el código del GTM OS: tiene cómo conectarlo (el plugin de Claude Code, la configuración
 de MCP) y guías para vender una app B2B.
@@ -37,7 +37,7 @@ ZalesMachine no los ve.
 
 ## Cómo empezar
 
-1. [Creá tu cuenta](https://gtm-os.zalesmachine.com/app/?crear=1) (1 minuto).
+1. [Creá tu cuenta](https://gtm-os.zalesmachine.com/app/?crear=1&src=github) (1 minuto).
 2. Sumá el conector a Claude. La URL es la misma para todos y no cambia nunca:
    **`https://gtm-os.zalesmachine.com/mcp`**
    - **claude.ai o la app de Claude:** Ajustes › Conectores › Agregar conector personalizado, con esa URL.
@@ -49,6 +49,7 @@ ZalesMachine no los ve.
      ```
      Después, en Claude Code, `/mcp` → **gtm-os** → **Authenticate**, y el mismo inicio de sesión.
 3. Abrí una conversación nueva y escribí **"¡Arranquemos con el GTM OS!"**. Claude te guía con el resto.
+   La prueba de 15 días arranca cuando te suscribís en esa puesta en marcha, no al crear la cuenta.
 
 Video: [cómo usar el GTM OS desde Claude Code](https://www.youtube.com/watch?v=HIbgVPhrH1M)
 
@@ -59,7 +60,8 @@ go-to-market del GTM OS, aplicado a tu proyecto. Cuando preguntás cómo consegu
 cuenta de si el canal cierra con tu precio, arma el ICP y el mensaje, calcula cuánta gente contactar con
 el benchmark publicado por país, escribe las secuencias, arma el checklist legal, te ayuda a contestar
 cada respuesta y hace la revisión semanal de tus números. Deja todo en una carpeta `gtm/` de tu proyecto
-y retoma desde ahí. Sirve aunque no uses el GTM OS, y no se mete en tus tareas de código.
+y retoma desde ahí. Sirve aunque no uses el GTM OS, y no se mete en tus tareas de código. Si después
+querés ejecutar con el GTM OS, te deja un archivo `gtm/traspaso.md` con todo lo trabajado para pasárselo.
 
 ```bash
 claude plugin marketplace add ZalesMachine/gtm-os-plugin
@@ -98,7 +100,7 @@ out without your OK, and your leads live in your own database.
 
 - **Pricing:** 15-day free trial, no card, with 3,000 ZM Credits. Then USD 400/month, including 6,000 ZM
   Credits per month for the bundled data tools. A paid Claude plan and your sending tools are paid separately.
-- **Get started:** [create an account](https://gtm-os.zalesmachine.com/app/?crear=1), then add the
+- **Get started:** [create an account](https://gtm-os.zalesmachine.com/app/?crear=1&src=github), then add the
   connector `https://gtm-os.zalesmachine.com/mcp` to Claude (Settings › Connectors › Add custom connector)
   or to Claude Code with `claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp`. Sign
   in with your GTM OS account (OAuth), pick your company, allow it, and say "Let's start with the GTM OS!".

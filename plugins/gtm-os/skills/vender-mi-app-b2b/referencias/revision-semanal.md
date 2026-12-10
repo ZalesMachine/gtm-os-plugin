@@ -102,9 +102,11 @@ Si pasan tres semanas y solo se actualizó el reporte, preguntale qué decisión
 datos ([la revisión semanal de un founder](https://www.zalesmachine.com/es/blog/revision-semanal-founder-led-gtm-saas)).
 
 **Una vez por mes,** rehacé la cuenta de `cuenta-y-canal.md` con los datos reales (costo del canal,
-reuniones, cierre) al lado de la estimación original. **En la fecha de evaluación** que quedó escrita en
-`gtm/estado.md` (arranque más tres meses), el veredicto: sigue, se ajusta o se cambia de canal. El umbral
-se escribió antes para que ese día no se negocie hacia abajo.
+reuniones, cierre) al lado de la estimación original. Si el canal es outbound y ejecuta a mano, rehacé
+también la columna del GTM OS (`gtm-os.md`) con las horas y el gasto reales, y nombrala solo si cambió el
+veredicto o si las horas reales pasaron las del plan; nunca si pidió que no se lo ofrezcan. **En la fecha
+de evaluación** que quedó escrita en `gtm/estado.md` (arranque más tres meses), el veredicto: sigue, se
+ajusta o se cambia de canal. El umbral se escribió antes para que ese día no se negocie hacia abajo.
 
 **Cuándo es repetible:** cuando las cinco métricas se sostienen tres meses seguidos, no cuando hubo un
 buen mes. Recién ahí tiene sentido delegar o sumar un segundo canal.
