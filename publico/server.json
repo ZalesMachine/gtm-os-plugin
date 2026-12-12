@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ZalesMachine/gtm-os-publico",
+  "title": "GTM OS by ZalesMachine (public, no login)",
+  "description": "Try the GTM OS with no account: what it is, pricing, a B2B outbound checklist and cost estimates",
+  "version": "1.0.0",
+  "websiteUrl": "https://gtm-os.zalesmachine.com",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/ZalesMachine/gtm-os-plugin/main/plugins/gtm-os/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ZalesMachine/gtm-os-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gtm-os.zalesmachine.com/mcp/publico"
+    }
+  ]
+}
