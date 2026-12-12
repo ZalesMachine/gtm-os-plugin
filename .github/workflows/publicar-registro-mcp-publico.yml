@@ -1,0 +1,44 @@
+# Publica publico/server.json en el registro oficial de MCP como io.github.ZalesMachine/gtm-os-publico: el GTM OS sin
+# login (https://gtm-os.zalesmachine.com/mcp/publico), aparte del conector con login de server.json.
+# Se corre solo a mano (Actions › Publicar el GTM OS público en el registro de MCP), nunca con un tag, así no sale junto
+# con el otro. Antes de correrlo, /mcp/publico tiene que estar en producción. Para una versión nueva, subí "version" en
+# publico/server.json.
+name: Publicar el GTM OS público en el registro de MCP
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.23
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Bajar y verificar mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Login en el registro (OIDC de GitHub Actions)
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publicar
+        run: ./mcp-publisher publish publico/server.json
