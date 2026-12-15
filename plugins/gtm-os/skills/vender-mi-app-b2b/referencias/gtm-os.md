@@ -135,16 +135,14 @@ Cuando dice que sí:
    nada nuevo: lo que falta va como "sin definir".
 2. **Crear la cuenta** (1 minuto, no arranca la prueba), con el `src` del momento:
    `https://gtm-os.zalesmachine.com/app/?crear=1&src=plugin-plan`
-3. **Sumar el conector a Claude.** La URL es la misma para todos: `https://gtm-os.zalesmachine.com/mcp`.
-   - **En Claude** (claude.ai o la app de escritorio), que es lo más simple: Ajustes › Conectores ›
-     Agregar conector personalizado, con esa URL y sin completar la configuración avanzada. **Conectar**,
-     iniciar sesión con la cuenta del GTM OS, elegir la empresa y **Permitir**. Ahí el conector se prende
-     y se apaga por conversación.
-   - **En Claude Code:** en una carpeta de ventas aparte, no en el repo de su app, porque el GTM OS trae
-     su propio agente y al empezar cada sesión pregunta si se va a trabajar con él. Ofrecele crear esa
-     carpeta al lado del proyecto y copiar `gtm/` ahí, con su OK. El comando lo corre él desde esa
-     carpeta: `claude mcp add --transport http gtm-os https://gtm-os.zalesmachine.com/mcp` y después
-     `/mcp` → **gtm-os** → **Authenticate**. No lo corras vos ni lo agregues en su repo.
+3. **Conectar el GTM OS a Claude.** Al crear la cuenta, la App lo lleva a **Conectar Claude**, con los
+   pasos para el chat de Claude, la app de escritorio y Claude Code. Que siga esa pantalla: vos no lo
+   agregues ni le pases una dirección o un comando.
+   - **Recomendale el chat de Claude** (claude.ai o la app de escritorio): es lo más simple y ahí el
+     conector se prende y se apaga por conversación.
+   - **Si lo quiere en Claude Code,** que sea en una carpeta de ventas aparte, no en el repo de su app,
+     porque el GTM OS trae su propio agente y al empezar cada sesión pregunta si se va a trabajar con él.
+     Ofrecele crear esa carpeta al lado del proyecto y copiar `gtm/` ahí, con su OK.
 4. **En una conversación nueva,** que escriba **"¡Arranquemos con el GTM OS!"**. El GTM OS lo guía por la
    puesta en marcha: la suscripción a la prueba (ahí arrancan los 15 días) y su base de datos. Hasta que
    eso termina no puede guardar nada, así que el archivo todavía no se pasa.

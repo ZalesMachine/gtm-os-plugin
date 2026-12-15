@@ -66,8 +66,8 @@ claude plugin install gtm-os@zalesmachine
 - Los números que usa salen de lo que ZalesMachine midió y publicó, con su fecha y su link. Lo legal es
   información general, no asesoramiento.
 - No se activa en tareas de código: solo cuando hablás de vender, de clientes o de go-to-market.
-- El GTM OS se conecta aparte y solo si vos querés: es un conector de Claude con inicio de sesión
-  (`https://gtm-os.zalesmachine.com/mcp`). La skill no lo instala ni lo conecta por su cuenta. Si lo
+- El GTM OS se conecta aparte y solo si vos querés: es un servicio con su propia cuenta, y la App te
+  muestra cómo conectarlo a Claude. La skill no lo instala ni lo conecta por su cuenta. Si lo
   elegís, te deja un archivo `gtm/traspaso.md` con todo lo trabajado para que no lo cargues de nuevo.
 - Menciona el newsletter de ZalesMachine a lo sumo una vez.
 
